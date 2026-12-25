@@ -1,0 +1,23 @@
+:root { --ink:#2b2118; --soft:#6b5a45; --paper:#f6ecd6; --card:#fbf4e4; --rule:#c9b48c; --red:#a63d2a; --gold:#d9a52b; }
+* { box-sizing:border-box; }
+body { margin:0; font:17px/1.55 ui-rounded,"SF Pro Rounded",-apple-system,system-ui,sans-serif; color:var(--ink); background:var(--paper); }
+.wrap { max-width:980px; margin:0 auto; padding:28px 20px 60px; }
+.lang { text-align:right; font-size:15px; } .lang a { color:var(--red); font-weight:700; text-decoration:none; margin-left:14px; }
+header { display:flex; gap:22px; align-items:center; margin:10px 0 26px; }
+header img { width:112px; height:112px; border-radius:24px; box-shadow:0 3px 10px rgba(43,33,24,.25); }
+h1 { font-size:2.1rem; margin:0; line-height:1.15; } .sub { color:var(--soft); font-size:1.1rem; margin:4px 0 0; }
+.date { display:inline-block; margin-top:10px; background:var(--ink); color:var(--paper); border-radius:999px; padding:5px 14px; font-size:.95rem; font-weight:700; }
+video { width:100%; border-radius:14px; background:#000; display:block; box-shadow:0 4px 16px rgba(43,33,24,.3); }
+h2 { font-size:1.3rem; margin:2.2em 0 .6em; border-bottom:2px solid var(--rule); padding-bottom:6px; }
+.cols { display:grid; grid-template-columns:1.4fr 1fr; gap:30px; } @media (max-width:760px){ .cols { grid-template-columns:1fr; } header { flex-direction:column; align-items:flex-start; } }
+ul { padding-left:1.2em; } li { margin:.35em 0; }
+.facts { background:var(--card); border:2px solid var(--rule); border-radius:14px; padding:6px 18px; }
+.facts dt { font-weight:700; color:var(--red); font-size:.8rem; letter-spacing:.06em; margin-top:12px; text-transform:uppercase; }
+.facts dd { margin:2px 0 10px; }
+.shots { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; } @media (max-width:640px){ .shots { grid-template-columns:1fr; } }
+.shots a img { width:100%; border-radius:10px; display:block; box-shadow:0 2px 8px rgba(43,33,24,.2); }
+.note { color:var(--soft); font-size:.92rem; } a { color:#8a4b1f; }
+hr { border:0; border-top:2px solid var(--rule); margin:3.5em 0 2.5em; }
+.switch { display:flex; gap:10px; justify-content:center; margin:16px 0 0; }
+.switch button { font:inherit; font-weight:700; border:2px solid var(--ink); background:transparent; color:var(--ink); border-radius:999px; padding:6px 18px; cursor:pointer; }
+.switch button.on { background:var(--ink); color:var(--paper); }

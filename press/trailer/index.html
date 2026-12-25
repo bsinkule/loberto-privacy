@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loberto For Hire: Trailer</title><link rel="stylesheet" href="../style.css">
+<style>.wrap{max-width:1100px;padding-top:24px} .top{display:flex;align-items:center;gap:14px;margin-bottom:16px} .top img{width:56px;height:56px;border-radius:13px} .top h1{font-size:1.5rem}</style></head>
+<body><div class="wrap">
+<div class="top"><img src="../media/icon_256.png" alt=""><h1 id="title">Loberto For Hire</h1></div>
+<video id="v" controls playsinline preload="metadata" poster="../media/poster_en.jpg" src="../media/trailer_en.mp4"></video>
+<div class="switch"><button id="b-en" class="on">English</button><button id="b-es">Español</button></div>
+<p class="note" style="text-align:center"><a href="../" id="more">Press kit: screenshots, facts and the icon</a></p>
+</div>
+<script>
+const v=document.getElementById('v');
+function set(l){ const es=l==='es'; v.src='../media/trailer_'+l+'.mp4'; v.poster='../media/poster_'+l+'.jpg';
+ document.getElementById('b-en').classList.toggle('on',!es); document.getElementById('b-es').classList.toggle('on',es);
+ document.getElementById('title').textContent=es?'Loberto el Justiciero':'Loberto For Hire';
+ document.getElementById('more').textContent=es?'Kit de prensa: capturas, datos y el icono':'Press kit: screenshots, facts and the icon';
+ document.getElementById('more').href=es?'../#es':'../'; document.documentElement.lang=l; }
+document.getElementById('b-en').onclick=()=>{set('en'); history.replaceState(null,'','#en');};
+document.getElementById('b-es').onclick=()=>{set('es'); history.replaceState(null,'','#es');};
+if(location.hash==='#es') set('es');
+</script></body></html>
